@@ -4,7 +4,7 @@
 
 **Un taxi sans chauffeur et un voiturier pour Nova-Life.**
 
-$\color{#F5C542}{\textsf{Bêta · en cours de développement}}$ &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
+$\color{#F5C542}{\textsf{Bêta · en cours de développement}}$ &nbsp;·&nbsp; [Support](https://discord.gg/4T2pZX9kYu)
 
 </div>
 
